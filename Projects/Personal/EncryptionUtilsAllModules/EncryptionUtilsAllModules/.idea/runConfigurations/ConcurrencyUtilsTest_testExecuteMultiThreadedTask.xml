@@ -1,0 +1,19 @@
+<component name="ProjectRunConfigurationManager">
+    <configuration default="false" name="ConcurrencyUtilsTest.testExecuteMultiThreadedTask" type="JUnit" factoryName="JUnit" folderName="concurrency-utils"
+                   nameIsGenerated="true">
+        <module name="EncryptionUtilsAllModules.concurrency-utils.test"/>
+        <extension name="coverage">
+            <pattern>
+                <option name="PATTERN" value="com.utils.concurrency.*"/>
+                <option name="ENABLED" value="true"/>
+            </pattern>
+        </extension>
+        <option name="PACKAGE_NAME" value="com.utils.concurrency"/>
+        <option name="MAIN_CLASS_NAME" value="com.utils.concurrency.ConcurrencyUtilsTest"/>
+        <option name="METHOD_NAME" value="testExecuteMultiThreadedTask"/>
+        <option name="TEST_OBJECT" value="method"/>
+        <method v="2">
+            <option name="MakeProject" enabled="true"/>
+        </method>
+    </configuration>
+</component>

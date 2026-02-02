@@ -1,0 +1,19 @@
+<component name="ProjectRunConfigurationManager">
+    <configuration default="false" name="JvmVersionTest.testIs32BitJvm" type="JUnit" factoryName="JUnit" folderName="app-info"
+                   nameIsGenerated="true">
+        <module name="EncryptionUtilsAllModules.app-info.test"/>
+        <extension name="coverage">
+            <pattern>
+                <option name="PATTERN" value="com.utils.app_info.*"/>
+                <option name="ENABLED" value="true"/>
+            </pattern>
+        </extension>
+        <option name="PACKAGE_NAME" value="com.utils.app_info"/>
+        <option name="MAIN_CLASS_NAME" value="com.utils.app_info.JvmVersionTest"/>
+        <option name="METHOD_NAME" value="testIs32BitJvm"/>
+        <option name="TEST_OBJECT" value="method"/>
+        <method v="2">
+            <option name="MakeProject" enabled="true"/>
+        </method>
+    </configuration>
+</component>

@@ -1,0 +1,16 @@
+ext {
+    mainClass = 'com.personal.encryption.AppStart' + project.name
+    projectVersion = '1.0.0'
+    jarFolderPath = 'C:\\IVI\\Apps\\Scripts\\General\\EncryptionUtils'
+
+    subProjectNames = [
+            ':app-info',
+            ':io-utils'
+    ]
+    compileClassPaths = []
+    compileJarFilePaths = []
+    testCompileClassPaths = []
+    testCompileJarFilePaths = []
+}
+
+apply from: gradle.ext.rootDirPath + '/common_build.gradle'

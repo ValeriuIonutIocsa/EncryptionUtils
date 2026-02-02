@@ -1,0 +1,19 @@
+<component name="ProjectRunConfigurationManager">
+    <configuration default="false" name="FactoryProxySettingsTest.testCreateProxySettings" type="JUnit" factoryName="JUnit" folderName="io-utils"
+                   nameIsGenerated="true">
+        <module name="EncryptionUtilsAllModules.io-utils.test"/>
+        <extension name="coverage">
+            <pattern>
+                <option name="PATTERN" value="com.utils.net.proxy.settings.*"/>
+                <option name="ENABLED" value="true"/>
+            </pattern>
+        </extension>
+        <option name="PACKAGE_NAME" value="com.utils.net.proxy.settings"/>
+        <option name="MAIN_CLASS_NAME" value="com.utils.net.proxy.settings.FactoryProxySettingsTest"/>
+        <option name="METHOD_NAME" value="testCreateProxySettings"/>
+        <option name="TEST_OBJECT" value="method"/>
+        <method v="2">
+            <option name="MakeProject" enabled="true"/>
+        </method>
+    </configuration>
+</component>
